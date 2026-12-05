@@ -1,5 +1,5 @@
 /* Administrative Affairs PWA app shell. Bump CACHE_NAME for each published release. */
-var CACHE_NAME = 'admin-affairs-pwa-v20-0';
+var CACHE_NAME = 'admin-affairs-pwa-v21-0';
 var REQUIRED_SHELL = ['./', './index.html'];
 var OPTIONAL_SHELL = ['./manifest.webmanifest', './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png'];
 var OWN_CACHE_PREFIXES = ['admin-affairs-pwa-'];
